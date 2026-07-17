@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Rajdhani:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg-primary: #010d1a;
+  --bg-secondary: #021428;
+  --bg-card: #041e33;
+  --bg-card-hover: #062847;
+  --accent-primary: #00d4ff;
+  --accent-secondary: #0066ff;
+  --accent-danger: #ff3b5c;
+  --accent-warning: #ffaa00;
+  --accent-success: #00ff88;
+  --text-primary: #e8f4f8;
+  --text-secondary: #7baec8;
+  --text-muted: #3d6b8a;
+  --border: #0a3855;
+  --border-bright: #0d5c8f;
+  --glow-blue: 0 0 20px rgba(0, 212, 255, 0.3);
+  --glow-red: 0 0 20px rgba(255, 59, 92, 0.3);
+  --font-display: 'Orbitron', monospace;
+  --font-ui: 'Rajdhani', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent-secondary);
+  border-radius: 3px;
+}
+
+a {
+  color: var(--accent-primary);
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-ui);
+}
+
+.leaflet-container {
+  background: var(--bg-primary) !important;
+}
